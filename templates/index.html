@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>House Price Prediction</title>
+</head>
+
+<body>
+
+    <h1>House Price Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="number" name="area" placeholder="Area" required><br><br>
+
+        <input type="number" name="bedrooms" placeholder="Bedrooms" required><br><br>
+
+        <input type="number" name="bathrooms" placeholder="Bathrooms" required><br><br>
+
+        <input type="number" name="stories" placeholder="Stories" required><br><br>
+
+        <label>Main Road</label>
+        <select name="mainroad">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Guest Room</label>
+        <select name="guestroom">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Basement</label>
+        <select name="basement">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Hot Water Heating</label>
+        <select name="hotwaterheating">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Air Conditioning</label>
+        <select name="airconditioning">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <input type="number" name="parking" placeholder="Parking" required><br><br>
+
+        <label>Preferred Area</label>
+        <select name="prefarea">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Semi Furnished</label>
+        <select name="semi_furnished">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <label>Unfurnished</label>
+        <select name="unfurnished">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <h2>
+        {{ prediction_text }}
+    </h2>
+
+</body>
+
+</html>
